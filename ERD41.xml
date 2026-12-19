@@ -1,0 +1,169 @@
+<?xml version='1.0' encoding='utf-8'?>
+<manifest>
+
+  <remote name="aosp" fetch="https://android.googlesource.com/" />
+  <default revision="refs/tags/android-2.1_r1" remote="aosp" sync-j="4" />
+
+  <project path="build" name="platform/build" revision="ea6d7d479d325ca397f6687bd35de83ae18e616d">
+    <copyfile src="core/root.mk" dest="Makefile" />
+  </project>
+
+  <project path="bionic" name="platform/bionic" revision="199f9d923804d74e021dd80e48ec75c0a96dba77" />
+
+  <project path="bootable/bootloader/legacy" name="platform/bootable/bootloader/legacy" revision="daac139d91f28ec1bf1d6706152d4394b1d63d48" />
+  <project path="bootable/diskinstaller" name="platform/bootable/diskinstaller" revision="8c3bbe179741dd58175c482e221849ea91c75543" />
+  <project path="bootable/recovery" name="platform/bootable/recovery" revision="54ec81fe86225d5f3ee3ab16e3266ae88cd639fa" />
+
+  <project path="cts" name="platform/cts" revision="a1e03a78508d78eb8269f18fa982d957eeabf3af" />
+  <project path="dalvik" name="platform/dalvik" revision="3dc6a81182178a8ac9570a7679cf24b6a2665a0b" />
+  <project path="development" name="platform/development" revision="42c35199db9b3ec2ec467f926538e5d748e0b49d" />
+
+  <project path="external/aes" name="platform/external/aes" revision="187d3f59bb4047b72031389420c51f19093ddf57" />
+  <project path="external/apache-http" name="platform/external/apache-http" revision="0975baec4ae0bb71b750180ca550b747cb1c3cd5" />
+  <project path="external/astl" name="platform/external/astl" revision="9294ee1e0b5c3ec9c54367149f61f81a5b02dad5" />
+  <project path="external/bison" name="platform/external/bison" revision="8e76ddc9e27edf701ace1b5aa7899d34673729fb" />
+  <project path="external/blktrace" name="platform/external/blktrace" revision="ecd48ece32418bc01bd134a84132a66d33463fb0" />
+  <project path="external/bluetooth/bluez" name="platform/external/bluetooth/bluez" revision="a74a11ed158d466e89c27961fe67934979104c38" />
+  <project path="external/bluetooth/glib" name="platform/external/bluetooth/glib" revision="4a1eff18c4d5dd497444006cdfd4cca92cfa69e5" />
+  <project path="external/bluetooth/hcidump" name="platform/external/bluetooth/hcidump" revision="827ee4b3a3926200c6f70e6be418656a6619aa2d" />
+  <project path="external/bsdiff" name="platform/external/bsdiff" revision="87efaabd800eb9fadfdbbacd23f8db8eea196df5" />
+  <project path="external/bzip2" name="platform/external/bzip2" revision="ea3872f89126c52173cbe4260296a8c13231824d" />
+  <project path="external/clearsilver" name="platform/external/clearsilver" revision="a588938409fac83e275e86b536325aede880b64a" />
+  <project path="external/dbus" name="platform/external/dbus" revision="daa995771246849ac9a9c3a1f8242507dd51cc2d" />
+  <project path="external/dhcpcd" name="platform/external/dhcpcd" revision="b22386a3de85d94030c7071760f4a5e3368bfbe5" />
+  <project path="external/dosfstools" name="platform/external/dosfstools" revision="8cb8a6ab7bd2b65a3498e3f175382eb14938c91f" />
+  <project path="external/dropbear" name="platform/external/dropbear" revision="a7356ee496e8aa44f57a3057d99654a5088bdec3" />
+  <project path="external/e2fsprogs" name="platform/external/e2fsprogs" revision="713786ef31b80d164af9a23b31b43b2fcc8169ae" />
+  <project path="external/elfcopy" name="platform/external/elfcopy" revision="3952da144dc023605886a6c54a4625d061e13dcb" />
+  <project path="external/elfutils" name="platform/external/elfutils" revision="d5dc7761c9d77a6dc30cd3ffc1f7ec7e5a934df8" />
+  <project path="external/embunit" name="platform/external/embunit" revision="2733dfc3650f15b30482fd3e8cea415609e357f5" />
+  <project path="external/emma" name="platform/external/emma" revision="dd848041237b660bad38e6567cbfc0c0c5161c24" />
+  <project path="external/esd" name="platform/external/esd" revision="c5bfcd55fde29ac2fe9523a42f8e63b01a3c32ae" />
+  <project path="external/expat" name="platform/external/expat" revision="c5b20fe9deacede72276a0c39142fa8397aa4602" />
+  <project path="external/fdlibm" name="platform/external/fdlibm" revision="3091ac8ce74041b0319a4f0324ede7fea60f943f" />
+  <project path="external/freetype" name="platform/external/freetype" revision="b729b266d2eda5ddc8ccbe65ca7e60304e502780" />
+  <project path="external/fsck_msdos" name="platform/external/fsck_msdos" revision="dad2c826912595061588bdb499cb47885ab6faaa" />
+  <project path="external/gdata" name="platform/external/gdata" revision="f0a74727c332afd7b545914858107cfef7ef1e7d" />
+  <project path="external/genext2fs" name="platform/external/genext2fs" revision="f48557d141eb70455c2ca861bc712424f8c2dc89" />
+  <project path="external/giflib" name="platform/external/giflib" revision="e8e0a0fd3470d1b176aad29011b3e8e2cc82a61a" />
+  <project path="external/googleclient" name="platform/external/googleclient" revision="38909bd6afb84dc1ccdc468ab86fe314ca063b05" />
+  <project path="external/grub" name="platform/external/grub" revision="d3cd74cd9698b0a7884882bfbd833f7e2049054d" />
+  <project path="external/gtest" name="platform/external/gtest" revision="f6071db8c6f4192253a3c544379ad35dcb64dab0" />
+  <project path="external/icu4c" name="platform/external/icu4c" revision="923b76a72be2fb67474901f3182998cac0b724fe" />
+  <project path="external/ipsec-tools" name="platform/external/ipsec-tools" revision="4fa9505300a7249a6c216da88a3180a3a37ef078" />
+  <project path="external/iptables" name="platform/external/iptables" revision="4de57f410efa6af852aa2b493b586de65529399f" />
+  <project path="external/jdiff" name="platform/external/jdiff" revision="e8dd3d5774057f923630005999fe3fb6616bd337" />
+  <project path="external/jhead" name="platform/external/jhead" revision="6a3cf8f158c6f0f7e069f8aeb0825a3fefeabd02" />
+  <project path="external/jpeg" name="platform/external/jpeg" revision="4e7198a44d57ac3d4a3220c3ba671362fa8b46c9" />
+  <project path="external/junit" name="platform/external/junit" revision="eb48dce6073cdc9f2e70a1ce5bc8ee2a34e765b8" />
+  <project path="external/lcc" name="platform/external/lcc" revision="7f21195e93d990cdfb120dd63bfab03a0bbe3f29" />
+  <project path="external/libffi" name="platform/external/libffi" revision="52a02b35a46de8c63601fbe036650968067c2a94" />
+  <project path="external/libpcap" name="platform/external/libpcap" revision="8659d9d348a61673a3e9ea0658bf07e53ef4aa0d" />
+  <project path="external/libpng" name="platform/external/libpng" revision="ad7722b90c934974c15d66afc8074c9c5389881f" />
+  <project path="external/libxml2" name="platform/external/libxml2" revision="60a4c356ee9ce5e9ccb23347c0381f0436192691" />
+  <project path="external/mtpd" name="platform/external/mtpd" revision="58c35fd8e8d71912c64cb55d6e27df50dde65f76" />
+  <project path="external/netcat" name="platform/external/netcat" revision="9f30e31cc7ef4e8cb9aaeb74bc999f0f0bbba127" />
+  <project path="external/netperf" name="platform/external/netperf" revision="945fbce14d217ce05aae77e10e86aacdcc5917e2" />
+  <project path="external/neven" name="platform/external/neven" revision="241299bf9b1c40412678c0b9f75be55da1c3e171" />
+  <project path="external/opencore" name="platform/external/opencore" revision="9816ec5242955fdf9226ff18f2e890df29a407e5" />
+  <project path="external/openssl" name="platform/external/openssl" revision="cbcd2652d419478b440ae473310e7c149ca96919" />
+  <project path="external/openvpn" name="platform/external/openvpn" revision="9442d8d84026743030a1c04b5b187237f4f76897" />
+  <project path="external/oprofile" name="platform/external/oprofile" revision="d6eeae3f5dd027a2d4e6b702cc07db4a605848c0" />
+  <project path="external/ping" name="platform/external/ping" revision="6ff4f0bd376f94d4876141c063c632b73c9e43a8" />
+  <project path="external/ppp" name="platform/external/ppp" revision="a09909acb81d23631b63010a53d715c15e462071" />
+  <project path="external/proguard" name="platform/external/proguard" revision="b72c5c2e5482cf10117b2b25f642f7616b2326c3" />
+  <project path="external/protobuf" name="platform/external/protobuf" revision="5493c80527770594637ddb7ca96725e7d2e04310" />
+  <project path="external/qemu" name="platform/external/qemu" revision="fa4610215cef5d4ccff7357c62d332d4d93e0f13" />
+  <project path="external/safe-iop" name="platform/external/safe-iop" revision="bd55e7247ae4c6b3ac5d5de3d8ae9669565cd010" />
+  <project path="external/skia" name="platform/external/skia" revision="9521ac9c669ee93f2e8ebfb4549ec64b57fe3559" />
+  <project path="external/sonivox" name="platform/external/sonivox" revision="f198281e8a0b62addc8f5304ba20983feda9f905" />
+  <project path="external/speex" name="platform/external/speex" revision="874bd25b39c5d8745ff7214432101a4cb80a5660" />
+  <project path="external/sqlite" name="platform/external/sqlite" revision="468ecb9591c35466d0a89b96d205da636a6f66a1" />
+  <project path="external/srec" name="platform/external/srec" revision="3133210f7381d7510af72a72a7472ab4fdaef698" />
+  <project path="external/strace" name="platform/external/strace" revision="a0b125c9afa56cc094f215fba1501aed5bbf9b66" />
+  <project path="external/svox" name="platform/external/svox" revision="22ebec38e77c35b76f6262277b255af00fefd491" />
+  <project path="external/tagsoup" name="platform/external/tagsoup" revision="5959bdc213c1da62e3fad4fa39bde16c4572a399" />
+  <project path="external/tcpdump" name="platform/external/tcpdump" revision="d9271b927ffc02a8afa407efe56452c26b3fde41" />
+  <project path="external/tesseract" name="platform/external/tesseract" revision="80fffb99f6f1c75cbbe497f5cef5b8d2b1b7e576" />
+  <project path="external/tinyxml" name="platform/external/tinyxml" revision="40c6c6704489593564bd9fbb7acba8ecd6c007f4" />
+  <project path="external/tremor" name="platform/external/tremor" revision="2dcb398bb3ec86a50f8b50d0a4297fff81719867" />
+  <project path="external/webkit" name="platform/external/webkit" revision="b6dfda269218c6c98b380703bc298aab6b0add05" />
+  <project path="external/wpa_supplicant" name="platform/external/wpa_supplicant" revision="f02dfc26f9c2a492e066582e7c739e11b0e88ff5" />
+  <project path="external/xdelta3" name="platform/external/xdelta3" revision="7f49c406a10f0d395cc380d432bb43b5f23c7268" />
+  <project path="external/xmlwriter" name="platform/external/xmlwriter" revision="6934ac109bf80019d70ea684c203f12ca58c365e" />
+  <project path="external/yaffs2" name="platform/external/yaffs2" revision="602f6390d4f5b7105aa5869193af5bd09550e8dd" />
+  <project path="external/zlib" name="platform/external/zlib" revision="890bf930c34d855a6fbb4d09463c1541e90381d0" />
+
+  <project path="frameworks/base" name="platform/frameworks/base" revision="b3d7a3c783b7ceb68f7f92857b13e86d4e1ef45a" />
+  <project path="frameworks/opt/com.google.android" name="platform/frameworks/opt/com.google.android" revision="e34c847d89accef6129d8de814f31f396e021098" />
+  <project path="frameworks/opt/com.google.android.googlelogin" name="platform/frameworks/opt/com.google.android.googlelogin" revision="ea576de4b099a95df8075e64d0556cc505d1b872" />
+  <project path="frameworks/opt/emoji" name="platform/frameworks/opt/emoji" revision="4c10be9fd6d06fe8cdd93d8966ffbb9942c87aad" />
+  <project path="frameworks/policies/base" name="platform/frameworks/policies/base" revision="c6e1493f164d62f7dc99a5a9df6a064c054b219f" />
+  <project path="hardware/broadcom/wlan" name="platform/hardware/broadcom/wlan" revision="22f9d1ad355474108432add8967729252cb85fdf" />
+  <project path="hardware/libhardware" name="platform/hardware/libhardware" revision="baf21439df7b4e641dfa990f12c287dc53c40f09" />
+  <project path="hardware/libhardware_legacy" name="platform/hardware/libhardware_legacy" revision="323028bd21a3d184efdcb2b6b0896fa343c32510" />
+  <project path="hardware/msm7k" name="platform/hardware/msm7k" revision="f06a9889288034e9bd3e54fbae3bb48ad7bd3f89" />
+  <project path="hardware/ril" name="platform/hardware/ril" revision="36b721c2fcbc98885a4ccd04ddf50dd690142d5e" />
+  <project path="hardware/ti/omap3" name="platform/hardware/ti/omap3" revision="d8b67d87f24cb14a2550934992536d7840008276" />
+  <project path="hardware/ti/wlan" name="platform/hardware/ti/wlan" revision="c19b5fbf869d50b2637e19802ef8bc683dc6e586" />
+
+  <project path="packages/apps/AlarmClock" name="platform/packages/apps/AlarmClock" revision="d212621ad1f3b14e200ab93a619ce80b763a55af" />
+  <project path="packages/apps/Bluetooth" name="platform/packages/apps/Bluetooth" revision="cd5ed0c7d04119e508fbddfd9656ef8559e3e524" />
+  <project path="packages/apps/Browser" name="platform/packages/apps/Browser" revision="6d0860d6014985cab3de1c8e4cca8bfbfb5183ef" />
+  <project path="packages/apps/Calculator" name="platform/packages/apps/Calculator" revision="10892cc17f80e82ce84c00968e37b0665a08f383" />
+  <project path="packages/apps/Calendar" name="platform/packages/apps/Calendar" revision="0e7235b00fdf47c773592a324c4a62ef95d1dcf4" />
+  <project path="packages/apps/Camera" name="platform/packages/apps/Camera" revision="7f16eeb992551654e2bb0699cd2a3723ce16292c" />
+  <project path="packages/apps/CertInstaller" name="platform/packages/apps/CertInstaller" revision="639674a0c2895882c535a80403dc1181965ed6f1" />
+  <project path="packages/apps/Contacts" name="platform/packages/apps/Contacts" revision="b2b4b3b39415af0db318d77c1f1a9562ef3295c5" />
+  <project path="packages/apps/DeskClock" name="platform/packages/apps/DeskClock" revision="c7edd6ea840e25cb04d090b6c29dc96c04d2be40" />
+  <project path="packages/apps/Email" name="platform/packages/apps/Email" revision="151ebde5d1135ca7b50ffd97df14cda5d3282477" />
+  <project path="packages/apps/Gallery" name="platform/packages/apps/Gallery" revision="e0a15f237d9722e69ab1e0375f24c698704528fe" />
+  <project path="packages/apps/Gallery3D" name="platform/packages/apps/Gallery3D" revision="b9044b4187fe8d9ca01809e2ffd217f15d812d28" />
+  <project path="packages/apps/GlobalSearch" name="platform/packages/apps/GlobalSearch" revision="55b940f913a3c7f0e0189411762b4931a3c19d15" />
+  <project path="packages/apps/GoogleSearch" name="platform/packages/apps/GoogleSearch" revision="95ed2f8a9e404124c09295f70f72c209d5f670bf" />
+  <project path="packages/apps/HTMLViewer" name="platform/packages/apps/HTMLViewer" revision="64ceedcb59dcc324f03424198af7727832d32518" />
+  <project path="packages/apps/IM" name="platform/packages/apps/IM" revision="68c0420bc90101d653366d973b8f12c19975d7a0" />
+  <project path="packages/apps/Launcher" name="platform/packages/apps/Launcher" revision="7398aa14d38af91a61a2c8b879024d984c568e0a" />
+  <project path="packages/apps/Launcher2" name="platform/packages/apps/Launcher2" revision="a6abce8464b57ce91e8f083951ad263370fc2da8" />
+  <project path="packages/apps/Mms" name="platform/packages/apps/Mms" revision="570a017af1751937c83389cfabf9db25586361f3" />
+  <project path="packages/apps/Music" name="platform/packages/apps/Music" revision="197d74317c3c44ed1f5ed7f40d769aec93c288f2" />
+  <project path="packages/apps/PackageInstaller" name="platform/packages/apps/PackageInstaller" revision="04a8dfdcfbe4267a585b8e7f4527f631f9291eba" />
+  <project path="packages/apps/Phone" name="platform/packages/apps/Phone" revision="c335ba22b8d739eddaed89b78fad4520abf36b19" />
+  <project path="packages/apps/Settings" name="platform/packages/apps/Settings" revision="7ceb387ee601655ba72264646e3d8ecf2d74c138" />
+  <project path="packages/apps/SoundRecorder" name="platform/packages/apps/SoundRecorder" revision="560d8a7070e976ec7a51775b1940599a26447bd0" />
+  <project path="packages/apps/Stk" name="platform/packages/apps/Stk" revision="62acae4b3214cdfe7e959d3a639abb8994918591" />
+  <project path="packages/apps/Sync" name="platform/packages/apps/Sync" revision="89c1dbd3141a0712fad4967d27956c962adeb84d" />
+  <project path="packages/apps/Updater" name="platform/packages/apps/Updater" revision="dd4a62dc05094157faebad960aa639fe96852d67" />
+  <project path="packages/apps/VoiceDialer" name="platform/packages/apps/VoiceDialer" revision="18a6b171a06029d0d465f4a70562c38cd42f70c0" />
+  <project path="packages/inputmethods/LatinIME" name="platform/packages/inputmethods/LatinIME" revision="dbde9b222997752d3a86a9aeba68b94d2940de68" />
+  <project path="packages/inputmethods/OpenWnn" name="platform/packages/inputmethods/OpenWnn" revision="31d95f0171794861eb8ed43588cca9d72c990cc6" />
+  <project path="packages/inputmethods/PinyinIME" name="platform/packages/inputmethods/PinyinIME" revision="256dc3edea464afb7696d807791cd12ac2be3c2b" />
+  <project path="packages/providers/ApplicationsProvider" name="platform/packages/providers/ApplicationsProvider" revision="245535f37fc9f99103c6526ed0e69c79a11eaba2" />
+  <project path="packages/providers/CalendarProvider" name="platform/packages/providers/CalendarProvider" revision="b4f5cda3fe87ccc09bd901450dc97c7bf7bc57b6" />
+  <project path="packages/providers/ContactsProvider" name="platform/packages/providers/ContactsProvider" revision="ea029fd79225640e49be82457b83b6b3a0279fd0" />
+  <project path="packages/providers/DownloadProvider" name="platform/packages/providers/DownloadProvider" revision="8dcf3cb2c499612b42e9eeab9164d5be7c539169" />
+  <project path="packages/providers/DrmProvider" name="platform/packages/providers/DrmProvider" revision="c2c3da47b94829f8dab12f0be21398fcd66162be" />
+  <project path="packages/providers/GoogleContactsProvider" name="platform/packages/providers/GoogleContactsProvider" revision="505845fa28d62bd4b6e26be2bd44447dfb849327" />
+  <project path="packages/providers/GoogleSubscribedFeedsProvider" name="platform/packages/providers/GoogleSubscribedFeedsProvider" revision="339ddea9f4aea582169b4537207cfdc7bc996a92" />
+  <project path="packages/providers/ImProvider" name="platform/packages/providers/ImProvider" revision="ed42ee14c8d93c791caf65dbf25481129266153f" />
+  <project path="packages/providers/ManagementProvider" name="platform/packages/providers/ManagementProvider" revision="6162ffa9cad74ad0d2f17ba0cfa27e901cefedc2" />
+  <project path="packages/providers/MediaProvider" name="platform/packages/providers/MediaProvider" revision="f432080cd4db6693806f4d54b52a35665d9884d7" />
+  <project path="packages/providers/TelephonyProvider" name="platform/packages/providers/TelephonyProvider" revision="1ecf192c60625c5227336430ee36705c13ae06e2" />
+  <project path="packages/providers/UserDictionaryProvider" name="platform/packages/providers/UserDictionaryProvider" revision="1b2d5b424d2010a42a8a012fcc3ac9f0a73d0f79" />
+  <project path="packages/providers/WebSearchProvider" name="platform/packages/providers/WebSearchProvider" revision="fbd352e0e07efb9ac5393ad68d495c0d24b9adc5" />
+  <project path="packages/services/EasService" name="platform/packages/services/EasService" revision="5f10a049e2f3f4c62ea709ee9f5f69c4515d1d95" />
+  <project path="packages/services/LockAndWipe" name="platform/packages/services/LockAndWipe" revision="e0363fe0011d900b89fe04a9f57cfd490adec693" />
+  <project path="packages/wallpapers/Basic" name="platform/packages/wallpapers/Basic" revision="06d2076e512e9345d31cdd1c79c4ad28d7add9bf" />
+  <project path="packages/wallpapers/LivePicker" name="platform/packages/wallpapers/LivePicker" revision="c1664042a632eb25f68487eb54ca8310be90da65" />
+  <project path="packages/wallpapers/MagicSmoke" name="platform/packages/wallpapers/MagicSmoke" revision="425c152170cade85a8e53f554c2f835eab78c30b" />
+  <project path="packages/wallpapers/MusicVisualization" name="platform/packages/wallpapers/MusicVisualization" revision="af20a0f6ea8460d3d33b1d3dab405eeab3862c4c" />
+
+  <project path="prebuilt" name="platform/prebuilt" revision="06b921bbac9351e641cb16bc9b64ea2b893bd4eb" />
+  <project path="sdk" name="platform/sdk" revision="132b77d91171a9a773fa6fe221f10c52ac996a75" />
+  <project path="system/bluetooth" name="platform/system/bluetooth" revision="a15c33f9aaf27f75a7f6fa02a539b54caace4d35" />
+  <project path="system/core" name="platform/system/core" revision="02effee6a9224b531cb3fe6eac8278b46b9fbe86" />
+  <project path="system/extras" name="platform/system/extras" revision="d989a8e37771a2f97b1c6ec45f29bb1bc94e7299" />
+  <project path="system/wlan/ti" name="platform/system/wlan/ti" revision="d60e69ac3931c3cf0f594670f8a0e0c7065b9b7f" />
+  <project path="vendor/sample" name="platform/vendor/sample" revision="d2e03b2d51dea646eeb91917cb471b58c307c2ae" />
+
+</manifest>
