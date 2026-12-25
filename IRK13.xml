@@ -245,6 +245,7 @@
   <project name="platform/hardware/qcom/media" path="hardware/qcom/media" revision="f1f18b0b5aadb0aeb23906ad3a854d6edc62dda7" />
   <project name="platform/hardware/ril" path="hardware/ril" revision="3b4ab8a169edccbc5ae04d3687d7b44c66687195" />
   <project name="platform/hardware/ti/omap3" path="hardware/ti/omap3" revision="71b33a71357b3ec211ae479b154cec071e379353" />
+  <project name="platform/hardware/ti/omap4" path="hardware/ti/omap4" />
   <project name="platform/libcore" path="libcore" revision="fa28df0d3ecd45625ae816f07303eca0821bea46" />
   <project name="platform/ndk" path="ndk" revision="770290ad4fe93628763cdbc6fe27f1bead07dfba" />
   <project name="platform/packages/apps/BasicSmsReceiver" path="packages/apps/BasicSmsReceiver" revision="94d2c07f4bc00baaa8d833062df386914930b58e" />
